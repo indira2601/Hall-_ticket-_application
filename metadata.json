@@ -1,0 +1,5 @@
+{
+  "name": "ExamPass - Student Hall Ticket Portal",
+  "description": "A minimalist, academic-focused mobile web application for managing and downloading college exam hall tickets, featuring a countdown timer, QR verification, and PDF generation.",
+  "requestFramePermissions": []
+}
